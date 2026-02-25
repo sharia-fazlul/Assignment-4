@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Tracker</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="bg-[#F1F2F4]">
+    <header class="w-[1110px] space-y-[30px] mx-auto">
+      <h1 class="font-bold text-[32px] text-[#002C5C] flex items-center">
+        Job Application Tracker
+      </h1>
+      <div class="grid justify-center grid-cols-3 gap-2 w-[1110px] h-[97px]">
+        <div class="bg-white rounded-2xl p-5">
+          <p class="font-medium size-4">Total</p>
+          <br />
+          <p id="total" class="font-bold size-6">0</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5">
+          <p class="font-medium size-4">Interview</p>
+          <br />
+          <p id="interview" class="font-bold size-6">0</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5">
+          <p class="font-medium size-4">Rejected</p>
+          <br />
+          <p id="rejected" class="font-bold size-6">0</p>
+        </div>
+      </div>
+    </header>
+    <hr class="my-8 w-[1110px] mx-auto text-[#898d95ae]" />
+    <main>
+      <section
+        class="grid grid-cols-2 justify-center w-[1110px] h-[26px] space-y-[30px] mx-auto gap-[80%] "
+      >
+        <div class="font-medium  text-[#002C5C]">Available Jobs</div>
+        <div class="font-normal  text-[#002c5c8c]">
+        <div>8 jobs</div>
+      </section>
+
+      <section class="w-[1110px] space-y-[30px] mx-auto">
+        <div >
+            <button id="all" class="bg-[#3B82F6] text-[#ffffff] px-6 py-2 rounded-xl ">All</button>
+            <button id="interv" class="px-6 py-2 rounded-xl bg-[#ffffff] text-[#002c5cb7]">Interview</button>
+            <button id="reject" class="px-6 py-2 rounded-xl bg-[#ffffff] text-[#002c5cb7]">Rejected</button>
+        </div>
+      </section>
+
+      <section id="allcards" class="my-10">
+        <!-- card 1 -->
+            <div class="card flex justify-between  bg-[#ffffff] w-[1110px] h-[280px] mx-auto px-3 py-3 ">
+                <!-- main part 1 -->
+                <div class="space-y-3">
+                    <!-- part 1 -->
+                    <div>
+                        <p class="company-name font-bold "> Mobile First Corp</p>
+                        <p class="position text-[#002c5c92]">React Native Developer</p>
+                        <br>
+                        <p class="job-type text-[#002c5c92]">Remote
+ • 
+Full-time 
+•
+ $130,000 - $175,000</p>
+                    </div>
+                    <br>
+                    <!-- part 2 -->
+                    
+                    <!-- part 3 -->
+                      <button class="status border-2 rounded-md p-1 bg-[#83addb7a]">Not Applied</button>
+                     <p class="project-details text-[#002c5c92]">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+
+                     <div class="flex gap-5">
+                         <button id="interv-btn"  class="border-[#10B981] text-[#10B981] font-bold border-2 rounded-md p-1">Interview</button><button id="reject-btn" class="border-[#EF4444] text-[#EF4444] font-bold border-2 rounded-md p-1">Rejected</button>
+                     </div>
+                </div>
+
+                <!-- main part 2 -->
+                
+                   <div id="delete-btn" class="absolute top-90 right-110 "> <button>><i class="fa-solid fa-trash"></i></i></button></div>
+             
+                </div>
+            </div>
+        <!-- card 2 -->
+         
+        <!-- card 3 -->
+        <!-- card 4 -->
+        <!-- card 5 -->
+        <!-- card 6 -->
+        <!-- card 7 -->
+        <!-- card 8 -->
+      </section>
+    </main>
+  </body>
+</html>
